@@ -56,7 +56,7 @@ const getIcon = (iconName: string, className: string) => {
   return icons[iconName] || <Lightbulb className={className} />;
 };
 
-// --- Particle Background Component (Agora sutil e para seções claras) ---
+// --- Particle Background Component ---
 const ParticleBackground: React.FC = () => {
   const canvasRef = useRef<HTMLCanvasElement>(null);
 
@@ -270,7 +270,8 @@ const App: React.FC = () => {
           </FadeIn>
           
           <FadeIn delay={300}>
-            <h1 className="text-5xl md:text-7xl font-sans font-light text-white tracking-tight mb-6 drop-shadow-lg">
+            {/* COR DA FONTE ALTERADA PARA AMARELO (AMBER-400) */}
+            <h1 className="text-5xl md:text-7xl font-sans font-light text-amber-400 tracking-tight mb-6 drop-shadow-2xl">
               {HEADER_INFO.name}
             </h1>
           </FadeIn>
@@ -282,7 +283,7 @@ const App: React.FC = () => {
           </FadeIn>
 
            <FadeIn delay={700}>
-            <div className="w-24 h-1 bg-gradient-to-r from-blue-600 via-blue-400 to-blue-600 mx-auto rounded-full mb-8 opacity-80"></div>
+            <div className="w-24 h-1 bg-gradient-to-r from-amber-500 via-amber-300 to-amber-500 mx-auto rounded-full mb-8 opacity-80 shadow-[0_0_15px_rgba(251,191,36,0.4)]"></div>
             <p className="text-sm md:text-base text-institution-800 font-bold tracking-wide uppercase drop-shadow-sm pb-10">
               {HEADER_INFO.subtitle}
             </p>
